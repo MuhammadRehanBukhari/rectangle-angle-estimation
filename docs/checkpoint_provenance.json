@@ -1,0 +1,62 @@
+[
+  {
+    "name": "classifier",
+    "source_checkpoint": "classifier_seed123_crop_sigma0.35_e200.pt",
+    "source_sha256": "a7dabb9290189cc6ff8b0f3c74f6e89a9e8939798aca711817986159bfd4d49c",
+    "provenance": "Previously completed project training run; renamed state keys only. Clean preprocessing and validation predictions verified exactly.",
+    "inference": "One direct pass; earlier reflection averaging is not used.",
+    "seed": 123,
+    "epochs": 200,
+    "initialization_hash_verified": "bea0e15486e69abfb3b6574debf4a269fa2b90f1279448d29f7e6a82b5374878"
+  },
+  {
+    "name": "regressor",
+    "source_checkpoint": "regressor_seed123_crop_mse_e200.pt",
+    "source_sha256": "59d23926a58b7f6c106554807bd9f74a9f484ccb3af87541f8231a7b0b683551",
+    "provenance": "Previously completed project training run; renamed state keys only. Clean preprocessing and validation predictions verified exactly.",
+    "inference": "One direct pass; earlier reflection averaging is not used.",
+    "seed": 123,
+    "epochs": 200,
+    "initialization_hash_verified": "72c73aea63f8d100196b5cf0fdcc7f5946d8553e30dc8d6fd4d01224ab43e4fd"
+  },
+  {
+    "name": "classifier_seed42",
+    "source_checkpoint": "classifier_seed42_crop_sigma0.35_e200.pt",
+    "source_sha256": "de57265374f24c2fd03ec2296360e2c151662279712772bc956d464b249708ec",
+    "provenance": "Previously completed project training run; renamed state keys only. Clean preprocessing and validation predictions verified exactly.",
+    "inference": "One direct pass; earlier reflection averaging is not used.",
+    "seed": 42,
+    "epochs": 200,
+    "initialization_hash_verified": "9df0313b359ac76a78c44c02c23613830be2e74a349b6407e85ef70b2ac065ea"
+  },
+  {
+    "name": "regressor_seed42",
+    "source_checkpoint": "regressor_seed42_crop_mse_e200.pt",
+    "source_sha256": "4bc3f7bc35ea0ebe6dc71a1927b880a6d0cf9940396792cb72d738bc8154a932",
+    "provenance": "Previously completed project training run; renamed state keys only. Clean preprocessing and validation predictions verified exactly.",
+    "inference": "One direct pass; earlier reflection averaging is not used.",
+    "seed": 42,
+    "epochs": 200,
+    "initialization_hash_verified": "c18f72cd0c44316a040b25c12e209b6741f754c7679082ac1161baba6b3cd409"
+  },
+  {
+    "name": "classifier_seed7",
+    "source_checkpoint": "classifier_seed7_crop_sigma0.35_e200.pt",
+    "source_sha256": "8f0e03b0b8994d470f245dbe3f3a06bd04d9502d3a5803300a92f04ec4022953",
+    "provenance": "Previously completed project training run; renamed state keys only. Clean preprocessing and validation predictions verified exactly.",
+    "inference": "One direct pass; earlier reflection averaging is not used.",
+    "seed": 7,
+    "epochs": 200,
+    "initialization_hash_verified": "920c8a6b18a207e57b8667dca4f49061dc9ddd90a5955e7845ae810e90d52bbd"
+  },
+  {
+    "name": "regressor_seed7",
+    "source_checkpoint": "regressor_seed7_crop_mse_e200.pt",
+    "source_sha256": "b6b79cab6b694695c5901e160ebca90e4fa644b636014d9632ceddd00fd9d2cc",
+    "provenance": "Previously completed project training run; renamed state keys only. Clean preprocessing and validation predictions verified exactly.",
+    "inference": "One direct pass; earlier reflection averaging is not used.",
+    "seed": 7,
+    "epochs": 200,
+    "initialization_hash_verified": "c555c1e1aee29ca356fe654a695bff077369115bc6a9ff1390bc10c906b58185"
+  }
+]

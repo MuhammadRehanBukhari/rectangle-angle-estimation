@@ -1,0 +1,9 @@
+{
+  "generator_reproduces_all_1000_supplied_pixel_arrays": true,
+  "generated_split_sizes": {
+    "train": 700,
+    "val": 150,
+    "test": 150
+  },
+  "generated_split_filenames_disjoint": true
+}

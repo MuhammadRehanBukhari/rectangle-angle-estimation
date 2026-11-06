@@ -1,0 +1,13 @@
+id,title,year,source,pdf_file
+1,OpenCV contributors. OpenCV-Python Tutorials (living documentation).,Living documentation,https://docs.opencv.org/4.x/d6/d00/tutorial_py_root.html,
+2,PyTorch contributors. Learn the Basics (living documentation).,Living documentation,https://docs.pytorch.org/tutorials/beginner/basics/intro.html,
+3,"He, Zhang, Ren and Sun. Deep Residual Learning for Image Recognition. CVPR 2016; arXiv 2015.",2016,https://arxiv.org/abs/1512.03385,papers/03_He_Zhang_Ren_and_Sun_Deep_Residual_Learning_for_Image_Recognition_CVPR_2016_arXiv_2015.pdf
+4,OpenCV contributors. Introduction to Principal Component Analysis.,Living documentation,https://docs.opencv.org/4.x/d1/dee/tutorial_introduction_to_pca.html,
+12,"Fischer, Dosovitskiy and Brox. Image Orientation Estimation with Convolutional Networks. GCPR 2015.",2015,https://lmb.informatik.uni-freiburg.de/Publications/2015/FDB15/,papers/12_Fischer_Dosovitskiy_and_Brox_Image_Orientation_Estimation_with_Convolutional_Networks_GCPR_2015.pdf
+13,Rusak et al. A simple way to make neural networks robust against diverse image corruptions. ECCV 2020.,2020,https://arxiv.org/abs/2001.06057,papers/13_Rusak_et_al_A_simple_way_to_make_neural_networks_robust_against_diverse_image_corruptions_ECCV_2020.pdf
+15,Hendrycks and Dietterich. Benchmarking Neural Network Robustness to Common Corruptions and Perturbations. ICLR 2019.,2019,https://arxiv.org/abs/1903.12261,papers/15_Hendrycks_and_Dietterich_Benchmarking_Neural_Network_Robustness_to_Common_Corruptions_and_Perturbati.pdf
+17,"Vasiljevic, Chakrabarti and Shakhnarovich. Examining the Impact of Blur on Recognition by Convolutional Networks. arXiv 2016, revised 2017.",2016; revised 2017,https://arxiv.org/abs/1611.05760,papers/17_Vasiljevic_Chakrabarti_and_Shakhnarovich_Examining_the_Impact_of_Blur_on_Recognition_by_Convolutiona.pdf
+21,"Wang, Chen, Lin, Han and Ding. RepViT: Revisiting Mobile CNN From ViT Perspective. CVPR 2024.",2024,https://arxiv.org/abs/2307.09283,papers/21_RepViT_Revisiting_Mobile_CNN_From_ViT_Perspective.pdf
+24,Improving Deep Regression with Ordinal Entropy,2023,https://arxiv.org/abs/2301.08915,papers/24_Improving_Deep_Regression_with_Ordinal_Entropy.pdf
+25,Phase-Shifting Coder: Predicting Accurate Orientation in Oriented Object Detection,2023,https://openaccess.thecvf.com/content/CVPR2023/html/Yu_Phase-Shifting_Coder_Predicting_Accurate_Orientation_in_Oriented_Object_Detection_CVPR_2023_paper.html,papers/25_Phase_Shifting_Coder_Predicting_Accurate_Orientation_in_Oriented_Object_Detection.pdf
+26,Investigating the Histogram Loss in Regression,2024; revised 2026,https://arxiv.org/abs/2402.13425,papers/26_Investigating_the_Histogram_Loss_in_Regression.pdf

@@ -1,0 +1,120 @@
+{
+  "dataset_signature": "147a2392c6943af008bc3b91998cdbf32565d36392a1e61ab9638514c2d24305",
+  "fresh_folder_execution_verified": true,
+  "models": [
+    {
+      "name": "resnet20_baseline",
+      "selected_epoch": 194,
+      "parameters": 270149
+    },
+    {
+      "name": "compact_hard",
+      "selected_epoch": 65,
+      "parameters": 53677
+    },
+    {
+      "name": "classifier",
+      "selected_epoch": 171,
+      "parameters": 53677
+    },
+    {
+      "name": "regressor",
+      "selected_epoch": 166,
+      "parameters": 52377
+    },
+    {
+      "name": "classifier_augmented",
+      "selected_epoch": 151,
+      "parameters": 53677
+    },
+    {
+      "name": "regressor_augmented",
+      "selected_epoch": 165,
+      "parameters": 52377
+    },
+    {
+      "name": "classifier_seed42",
+      "selected_epoch": 176,
+      "parameters": 53677
+    },
+    {
+      "name": "regressor_seed42",
+      "selected_epoch": 197,
+      "parameters": 52377
+    },
+    {
+      "name": "classifier_seed7",
+      "selected_epoch": 169,
+      "parameters": 53677
+    },
+    {
+      "name": "regressor_seed7",
+      "selected_epoch": 197,
+      "parameters": 52377
+    }
+  ],
+  "notebooks": [
+    {
+      "name": "01_Data_Generation_and_Checks.ipynb",
+      "code_cells": 13,
+      "executed": true,
+      "embedded_images": 4
+    },
+    {
+      "name": "02_Literature_and_Design.ipynb",
+      "code_cells": 2,
+      "executed": true,
+      "embedded_images": 0
+    },
+    {
+      "name": "03_Geometric_Baseline.ipynb",
+      "code_cells": 7,
+      "executed": true,
+      "embedded_images": 1
+    },
+    {
+      "name": "04_ResNet20_Baseline.ipynb",
+      "code_cells": 23,
+      "executed": true,
+      "embedded_images": 4
+    },
+    {
+      "name": "05_Compact_Residual_Classifier.ipynb",
+      "code_cells": 24,
+      "executed": true,
+      "embedded_images": 6
+    },
+    {
+      "name": "06_Compact_Residual_Regressor.ipynb",
+      "code_cells": 22,
+      "executed": true,
+      "embedded_images": 5
+    },
+    {
+      "name": "07_Comparison.ipynb",
+      "code_cells": 9,
+      "executed": true,
+      "embedded_images": 3
+    },
+    {
+      "name": "08_Robustness_Experiments.ipynb",
+      "code_cells": 24,
+      "executed": true,
+      "embedded_images": 2
+    },
+    {
+      "name": "09_Model_Choice_Experiments.ipynb",
+      "code_cells": 22,
+      "executed": true,
+      "embedded_images": 1
+    }
+  ],
+  "two_approach_comparison_verified_in_extracted_folder": true,
+  "submission_folder_execution": {
+    "date": "2026-11-06",
+    "notebooks_passed": 9,
+    "training_repeated": false,
+    "mode": "Execute all notebook code from src using the installed project environment; load and evaluate matching saved checkpoints.",
+    "pip_check": "No broken requirements found."
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "python": "3.14.8 | packaged by Anaconda, Inc. | (main, Oct  1 2026, 20:25:10) [MSC v.1942 64 bit (AMD64)]",
+  "packages": {
+    "torch": "2.15.0+cpu",
+    "numpy": "2.5.4",
+    "pandas": "3.0.6",
+    "matplotlib": "3.11.2",
+    "Pillow": "12.3.0",
+    "opencv-python": "5.0.0.93",
+    "scikit-learn": "1.9.1",
+    "nbformat": "5.11.1",
+    "ipykernel": "7.3.0",
+    "jupyterlab": "4.6.4"
+  },
+  "device": "CPU",
+  "torch_threads_per_training_run": 4,
+  "torch_threads_per_timing_run": 4
+}

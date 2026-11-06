@@ -1,0 +1,4 @@
+Split,Images,Min angle,Max angle
+train,700,-9.978651,9.995307
+val,150,-9.989625,9.940693
+test,150,-9.9802,9.94138

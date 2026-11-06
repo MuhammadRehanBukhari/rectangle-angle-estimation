@@ -1,0 +1,3 @@
+Task,Checkpoint,Selection,Validation accuracy (%),Validation MAE (deg)
+Classification,models/classifier_augmented.pt,"Validation accuracy, then MAE",94.66666412353516,0.23613108694553375
+Regression,models/regressor_augmented.pt,"Validation MAE, then RMSE",92.0,0.05919830873608589
