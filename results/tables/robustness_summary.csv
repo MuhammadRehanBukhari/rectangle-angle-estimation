@@ -1,0 +1,31 @@
+condition,method,mae_deg,rmse_deg,max_err_deg,within_0_5_pct
+clean,Image Moments (PCA),0.001244,0.001816,0.008743,100.0
+clean,cv2.minAreaRect,0.130619,0.281299,1.466228,92.0
+clean,NN Classifier (Clean),0.085118,0.116883,0.507444,99.5
+clean,NN Regressor (Clean),0.158287,0.197306,0.667283,99.5
+clean,NN Classifier (Robust),0.07012,0.104573,0.470241,100.0
+clean,NN Regressor (Robust),0.131261,0.167345,0.585034,98.5
+noise,Image Moments (PCA),28.777952,37.700766,91.143379,4.0
+noise,cv2.minAreaRect,0.156121,0.239618,1.065059,94.0
+noise,NN Classifier (Clean),0.657266,0.792486,2.247813,39.0
+noise,NN Regressor (Clean),0.965694,1.137334,2.449084,28.0
+noise,NN Classifier (Robust),0.086125,0.119046,0.470803,100.0
+noise,NN Regressor (Robust),0.159926,0.20168,0.612166,98.5
+blur,Image Moments (PCA),0.001901,0.002874,0.010675,100.0
+blur,cv2.minAreaRect,0.11943,0.250478,1.244323,93.0
+blur,NN Classifier (Clean),0.457414,0.580505,2.017037,58.5
+blur,NN Regressor (Clean),0.995043,1.237015,2.951258,36.0
+blur,NN Classifier (Robust),0.071573,0.106971,0.474676,100.0
+blur,NN Regressor (Robust),0.134765,0.172057,0.563942,99.5
+noise_blur,Image Moments (PCA),28.804528,37.724279,91.129888,4.0
+noise_blur,cv2.minAreaRect,0.317638,0.423664,1.45957,79.0
+noise_blur,NN Classifier (Clean),2.425443,2.930284,7.502734,12.0
+noise_blur,NN Regressor (Clean),1.687137,2.001366,4.409441,16.0
+noise_blur,NN Classifier (Robust),0.114121,0.149212,0.471963,100.0
+noise_blur,NN Regressor (Robust),0.177792,0.23148,0.835451,96.5
+low_contrast,Image Moments (PCA),44.242116,51.906685,97.982923,2.0
+low_contrast,cv2.minAreaRect,0.121504,0.260186,1.244323,92.5
+low_contrast,NN Classifier (Clean),2.404646,2.867337,5.957986,18.0
+low_contrast,NN Regressor (Clean),4.590551,5.297744,9.314744,6.5
+low_contrast,NN Classifier (Robust),0.075901,0.110635,0.476644,100.0
+low_contrast,NN Regressor (Robust),0.174071,0.230542,0.899343,96.0

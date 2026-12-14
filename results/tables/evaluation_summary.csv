@@ -1,0 +1,8 @@
+method,mae_deg,rmse_deg,max_err_deg,within_0_1_pct,within_0_5_pct,parameters,ms_per_image
+Image Moments (PCA),0.001244,0.001816,0.008743,100.0,100.0,0,0.014
+cv2.minAreaRect,0.130619,0.281299,1.466228,78.5,92.0,0,0.056
+NN Classifier Clean (Argmax),0.25861,0.304575,0.704895,21.5,92.0,193396,1.061
+NN Classifier Clean (Expected),0.085118,0.116883,0.507444,70.5,99.5,193396,1.061
+NN Regressor Clean,0.158287,0.197306,0.667283,39.5,99.5,192161,0.998
+NN Classifier Robust (Expected),0.07012,0.104573,0.470241,81.0,100.0,193396,1.116
+NN Regressor Robust,0.131261,0.167345,0.585034,43.5,98.5,192161,0.996

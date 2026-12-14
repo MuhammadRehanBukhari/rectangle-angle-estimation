@@ -1,0 +1,4 @@
+method,num_seeds,mae_mean_deg,mae_std_deg,rmse_mean_deg,rmse_std_deg,within_0_1_mean_pct
+NN Classifier Clean (Argmax),3,0.252944,0.004049,0.295049,0.006812,21.5
+NN Classifier Clean (Expected),3,0.066005,0.014417,0.100778,0.012142,82.67
+NN Regressor Clean,3,0.153001,0.005765,0.1951,0.008968,41.67
